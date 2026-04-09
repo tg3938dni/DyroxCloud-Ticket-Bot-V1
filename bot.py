@@ -13,7 +13,7 @@ load_dotenv()
 TOKEN = os.getenv("TOKEN")
 MONGO_URI = os.getenv("MONGO_URI")
 LTC_ADDRESS = os.getenv("LTC_ADDRESS")
-VOUCH_CHANNEL_ID = 1489350462724640768
+VOUCH_CHANNEL_ID = 1489966873574510702
 PROOF_CHANNEL_ID = int(os.getenv("PROOF_CHANNEL_ID"))
 DEALER_ROLE_ID = int(os.getenv("DEALER_ROLE_ID"))
 BUYER_ROLE_ID = int(os.getenv("BUYER_ROLE_ID"))
@@ -495,18 +495,18 @@ async def panel(ctx):
         description=(
             "┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈\n"
 "__**Check Out Our Stock Lists**__ :-\n"
-
-" Mc Plan's <#1489349016771760190>\n"
-" LiveStock <#1489348885800550560>\n"
-" OttsStock <#1489349053417521353>\n"
+"> Dubai Node - <#1489966855643730021> \n"
+"> Vps plan's - <#1489966864288452608> \n"
+"> Domains - <#1489966861671075911> \n"
 "┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈\n"
-"__**Trusted Mart made With Love & Support**__\n"
-"- **Over 450+ deals**\n"
-"- ** 24/7  customer support**\n"
-"- **300+ reviews & 250+ proofs**\n"
+"__**DyroxCloud made With Love & Support**__\n"
+"> - Dubai's Node's ✅\n"
+"> - Indian's Node's ✅\n"
+"> - Vps Plan's ovh  ✅\n"
+"> - payment methods✅\n"
 "┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈\n"
 "__**How To avoid Scams? **__\n"
-"- **make sure You Are Dealing with Real Owners i.e. Darinda Or Elf or Jallad**\n"
+"- **make sure You Are Dealing with Real Owners i.e. Darinda**\n"
 "- **We never Reject mm**\n"
 "- **make report ticket from ticket named channel to Mark Anyone Scammer**\n"
 "┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈\n"
